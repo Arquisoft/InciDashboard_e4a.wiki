@@ -1,16 +1,13 @@
 # **Wiki GestUsers**
 
-Se trata de un sistema Informático de análisis de incidencias que estará dividido en cuatro módulos:
+* **[Loader](https://github.com/Arquisoft/Loader_e4a.git)**, Este módulo se encarga de cargar los datos de los agentes que podrán enviar incidencias al sistema.
+* **[Agents](https://github.com/Arquisoft/Loader_e4a.git)**,  que consiste en un servicio Web REST que permitirá consultar y obtener información de los agentes que participan en el sistema.
+* **[InciManager](https://github.com/Arquisoft/InciManager_e4a.git)** Se encargará de tramitar las incidencias que serán enviadas por los agentes. Este se comunicará con [Agents](https://github.com/Arquisoft/Loader_e4a.git) para comprobar que los agentes dados de alta en el sistema si tienen permisos para enviar incidencias.
+* **[InciDashboard](https://github.com/Arquisoft/InciDashboard_e4a.git)** Se comunica con el módulo Incidence Manager para recibir las incidencias del sistema con sus propiedades, y de esta manera poder visualizarlas, gestionarlas y asignarlas a operarios.* **InciDashboard** Se comunica con el módulo Incidence Manager para recibir las incidencias del sistema con sus propiedades, y de esta manera poder visualizarlas, gestionarlas y asignarlas a operarios.
 
-* **Loader**: Cargará los datos de los agentes que podrán enviar incidencias al sistema. Podrá haber diferentes tipos de agentes: personas físicas, entidades, sensores, etc.
-Cada tipo de usuario estará identificado por una palabra clave.
+Los estudiantes deberán implementar el software descrito en este documento en dos equipos de 3-5 personas durante 3 semanas. Un equipo desarrollará el módulo Loader e InciManager y otro equipo desarrollará el módulo Agents y InciDashboard.
 
-* **Agents**: Servicio Web _REST_ que permitirá consultar y
-obtener información de los agentes, anteriormente citados, que participan en el sistema.
-
-* **InciManager** Se encargará de tramitar las incidencias que serán enviadas por los agentes. Este se comunicará con _Agents_ para comprobar que los agentes dados de alta en el sistema si tienen permisos para enviar incidencias.
-
-En este repositorio nos centraremos en el desarrollo de ambos módulos, Loader y Agents.
+En los próximos entregables, los estudiantes crearán la arquitectura e implementarán un prototipo del resto del sistema de participación ciudadana del cual formará parte el sistema actual.
 
 ## Authors
 
