@@ -12,19 +12,7 @@ obtener información de los agentes, anteriormente citados, que participan en el
 
 En este repositorio nos centraremos en el desarrollo de ambos módulos, Loader y Agents.
 
-## Authors originales
-
-* Daniel Alba Muñiz (UO245188)
-* José Luis Bugallo González (UO244702)
-* Ignacio Escribano Burgos (UO227766)
-* Daniel Duque Barrientos (UO245553)
-* Rubén de la Varga Cabero (UO246977)
-* David Lorenzo González (UO244795)
-* Martín Peláez Díaz (UO236974)
-* Laura Menéndez Pérez (UO244646)
-* Fernando Palazuelo Ginzo (UO244588)
-
-## Authors modificacion
+## Authors
 
 * Pablo Amorín Triana (UO237060)
 * Hugo Perez Fernandez (UO250708)
